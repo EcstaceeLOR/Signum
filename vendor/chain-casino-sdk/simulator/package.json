@@ -12,25 +12,25 @@
     "check-types": "tsc --noEmit"
   },
   "dependencies": {
-    "@noble/curves": "^2.4.0",
+    "@noble/curves": "^2.5.0",
     "@noble/hashes": "^2.4.0",
-    "penpal": "^7.0.4",
-    "react": "^19.2.6",
-    "react-dom": "^19.2.6",
-    "viem": "^2.52.2",
-    "zod": "^4.4.3"
+    "penpal": "^8.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "viem": "^2.58.10",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@tailwindcss/vite": "^4.3.3",
-    "@types/node": "^24.12.4",
-    "@types/react": "^19.2.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.2.0",
-    "@vitejs/plugin-react": "^5.0.4",
-    "hardhat": "3.12.0",
-    "solc": "^0.8.30",
+    "@vitejs/plugin-react": "^6.3.1",
+    "hardhat": "3.24.0",
+    "solc": "^0.8.39",
     "tailwindcss": "^4.3.3",
     "tsx": "^4.21.0",
-    "typescript": "^5.9.3",
-    "vite": "^7.3.0"
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
   }
 }

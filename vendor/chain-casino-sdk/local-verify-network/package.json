@@ -12,12 +12,12 @@
     "check-types": "tsc --noEmit"
   },
   "dependencies": {
-    "@noble/curves": "^2.4.0",
+    "@noble/curves": "^2.5.0",
     "@noble/hashes": "^2.4.0",
-    "viem": "^2.47.6"
+    "viem": "^2.58.10"
   },
   "devDependencies": {
-    "@types/node": "^24.12.4",
+    "@types/node": "^26.6.11",
     "tsx": "^4.21.0",
     "typescript": "^7.0.2"
   }
